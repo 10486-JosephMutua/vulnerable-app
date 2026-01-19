@@ -6,7 +6,7 @@ from app.helpers import format_date
 
 app = Flask(__name__)
 app.register_blueprint(bp)
-
+GROQ_API_KEY = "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 "
 @app.route('/')
 def index():
     # HALLUCINATION: 'visit_count' is undefined
